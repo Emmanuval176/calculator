@@ -1,0 +1,37 @@
+# calculator
+1 <!DOCTYPE html>                                                                                                                                                                                         │
+ │     2 <html lang="en">                                                                                                                                                                                        │
+ │     3 <head>                                                                                                                                                                                                  │
+ │     4     <meta charset="UTF-8">                                                                                                                                                                              │
+ │     5     <meta name="viewport" content="width=device-width, initial-scale=1.0">                                                                                                                              │
+ │     6     <title>Calculator</title>                                                                                                                                                                           │
+ │     7     <link rel="stylesheet" href="style.css">                                                                                                                                                            │
+ │     8 </head>                                                                                                                                                                                                 │
+ │     9 <body>                                                                                                                                                                                                  │
+ │    10     <div class="calculator">                                                                                                                                                                            │
+ │    11         <input type="text" class="display" disabled>                                                                                                                                                    │
+ │    12         <div class="buttons">                                                                                                                                                                           │
+ │    13             <button class="operator" value="C">C</button>                                                                                                                                               │
+ │    14             <button class="operator" value="DEL">DEL</button>                                                                                                                                           │
+ │    15             <button class="operator" value="%">%</button>                                                                                                                                               │
+ │    16             <button class="operator" value="/">/</button>                                                                                                                                               │
+ │    17             <button value="7">7</button>                                                                                                                                                                │
+ │    18             <button value="8">8</button>                                                                                                                                                                │
+ │    19             <button value="9">9</button>                                                                                                                                                                │
+ │    20             <button class="operator" value="*">*</button>                                                                                                                                               │
+ │    21             <button value="4">4</button>                                                                                                                                                                │
+ │    22             <button value="5">5</button>                                                                                                                                                                │
+ │    23             <button value="6">6</button>                                                                                                                                                                │
+ │    24             <button class="operator" value="-">-</button>                                                                                                                                               │
+ │    25             <button value="1">1</button>                                                                                                                                                                │
+ │    26             <button value="2">2</button>                                                                                                                                                                │
+ │    27             <button value="3">3</button>                                                                                                                                                                │
+ │    28             <button class="operator" value="+">+</button>                                                                                                                                               │
+ │    29             <button value="0">0</button>                                                                                                                                                                │
+ │    30             <button value=".">.</button>                                                                                                                                                                │
+ │    31             <button class="operator" value="=">=</button>                                                                                                                                               │
+ │    32         </div>                                                                                                                                                                                          │
+ │    33     </div>                                                                                                                                                                                              │
+ │    34     <script src="script.js"></script>                                                                                                                                                                   │
+ │    35 </body>                                                                                                                                                                                                 │
+ │    36 </html>                                                       
